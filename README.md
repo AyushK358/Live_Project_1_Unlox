@@ -18,7 +18,9 @@ This project was built with strict data-cleaning parameters and statistical rigo
 ##  Key Insights Uncovered
 
 The skill multiplier:- learning system design is very useful, commanding 21% premium. Aspirants can prioritize it.
+
 The unicorn ceiling:- Unicorns pay a baseline median of 27.4 LPA.
+
 The Experience Jump:- There is a steep Salary increase for SDE backend Between 0-1 year mark(11.6 LPA) and 2-3 year mark(19.8 LPA)
 
 ##  How to Run the Project
