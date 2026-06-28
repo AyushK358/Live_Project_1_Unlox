@@ -17,9 +17,9 @@ This project was built with strict data-cleaning parameters and statistical rigo
 
 ##  Key Insights Uncovered
 
-1. **The Skill Multiplier:** Mastering **System Design** is the single highest leverage move for an SDE, commanding a **21.1% premium** (boosting median CTC from 20.9 LPA to 25.3 LPA).
-2. **The Unicorn Ceiling:** When controlling for the exact same role (SDE Backend), Unicorns pay a baseline median of **27.35 LPA**, completely outbidding traditional MNCs (20.45 LPA) by a staggering **33.7%**.
-3. **The Experience Escape Velocity:** The steepest salary acceleration for backend engineers occurs between the 0-1 year mark (11.7 LPA) and the 2-3 year mark (19.8 LPA), representing a massive **69% growth jump**.
+The skill multiplier:- learning system design is very useful, commanding 21% premium. Aspirants can prioritize it.
+The unicorn ceiling:- Unicorns pay a baseline median of 27.4 LPA.
+The Experience Jump:- There is a steep Salary increase for SDE backend Between 0-1 year mark(11.6 LPA) and 2-3 year mark(19.8 LPA)
 
 ##  How to Run the Project
 1. Clone this repository or download the files.
