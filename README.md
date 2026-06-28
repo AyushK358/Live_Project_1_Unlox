@@ -1,11 +1,11 @@
 # Live_Project_1_Unlox
-# 🚀 Bangalore Tech Salary Decoder (2024)
+#  Bangalore Tech Salary Decoder (2024)
 
 **Author:** Ayush Gharde  
 **Project Type:** 2-Hour Industry Sprint (The Unlox Academy)  
 **Tech Stack:** Python, Pandas, NumPy, Jupyter Notebook / Google Colab  
 
-## 📌 Project Overview
+##  Project Overview
 This project transforms a raw, synthetic HR dataset of 1,015 Bengaluru tech professionals into a clean, actionable salary-intelligence report. The goal was to move beyond generic salary aggregators and use programmatic data analysis to uncover the real drivers of compensation in the 2024 tech market, specifically analyzing role variants, skill premiums, company types, and experience curves.
 
 ##  Key Technical Implementations
